@@ -1,0 +1,20 @@
+[
+    {
+        "name": "Carrelage sol grès cérame beige 45x45 cm",
+        "price": "12,90 €",
+        "url": "https://www.leroymerlin.fr/produit/carrelage-sol-gres-cerame-beige-45x45-cm",
+        "category": "tiles"
+    },
+    {
+        "name": "Vasque ronde céramique blanche Ø 40 cm",
+        "price": "45,00 €",
+        "url": "https://www.castorama.fr/produit/vasque-ronde-ceramique-blanche-40-cm",
+        "category": "sinks"
+    },
+    {
+        "name": "Toilette suspendue avec abattant soft-close",
+        "price": "139,00 €",
+        "url": "https://www.manomano.fr/produit/toilette-suspendue-avec-abattant-soft-close",
+        "category": "toilets"
+    }
+]

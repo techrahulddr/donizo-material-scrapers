@@ -1,0 +1,4 @@
+pytest~=8.2.2
+PyYAML~=6.0.2
+undetected-chromedriver~=3.5.5
+selenium~=4.25.0

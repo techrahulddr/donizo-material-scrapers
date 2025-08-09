@@ -1,0 +1,43 @@
+﻿categories:
+  tiles:
+    url: "https://www.leroymerlin.fr/v3/p/produits/carrelage-sol-et-mur-l1308217637"
+    selectors:
+      product: ".product-card"
+      name: ".product-title"
+      price: ".price"
+      url: "a::attr(href)"
+  sinks:
+    url: "https://www.castorama.fr/salle-de-bains/vasques-et-lavabos/cat_id_125.cat"
+    selectors:
+      product: ".product-card"
+      name: ".product-title"
+      price: ".price"
+      url: "a::attr(href)"
+  toilets:
+    url: "https://www.manomano.fr/c/toilettes-1227"
+    selectors:
+      product: ".product-card"
+      name: ".product-title"
+      price: ".price"
+      url: "a::attr(href)"
+  paint:
+    url: "https://www.leroymerlin.fr/v3/p/produits/peinture-et-droguerie-l1308217953"
+    selectors:
+      product: ".product-card"
+      name: ".product-title"
+      price: ".price"
+      url: "a::attr(href)"
+  vanities:
+    url: "https://www.castorama.fr/salle-de-bains/meubles-de-salle-de-bains/cat_id_126.cat"
+    selectors:
+      product: ".product-card"
+      name: ".product-title"
+      price: ".price"
+      url: "a::attr(href)"
+  showers:
+    url: "https://www.manomano.fr/c/douche-1226"
+    selectors:
+      product: ".product-card"
+      name: ".product-title"
+      price: ".price"
+      url: "a::attr(href)"
